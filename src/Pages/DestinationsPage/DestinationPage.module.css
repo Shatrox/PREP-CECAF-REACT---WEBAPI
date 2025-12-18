@@ -1,0 +1,55 @@
+.page-background {
+    background-color: #f0f4f8; /* solid background */
+    min-height: 100vh; /* fill entire screen */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center horizontally */
+    justify-content: center; /* center vertically */
+    padding: 20px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.page-title {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    margin-bottom: 40px;
+    color: #333;
+    font-size: 3rem;
+}
+
+.destinations-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center each card horizontally */
+    gap: 20px; /* spacing between cards */
+    width: 100%; 
+}
+
+.destination-card {
+    padding: 30px 50px;
+    background: rgba(255, 255, 255, 0.9); 
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    width: auto; /* important: don't stretch full width */
+    max-width: 400px; /* optional: limit card width */
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+
+.destination-link {
+    text-decoration: none;
+    color: #007BFF;
+    font-weight: bold;
+    font-size: 1.6rem;
+    transition: color 0.3s;
+}
+
+.destination-link:hover {
+    color: #0056b3;
+}

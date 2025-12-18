@@ -1,0 +1,15 @@
+.form-style{
+
+    display: flex;
+    flex-direction: column;
+    
+    input{
+        padding: 5px;
+        margin: 20px;
+    }
+
+    textarea{
+        padding: 5px;
+        margin: 20px;
+    }
+}

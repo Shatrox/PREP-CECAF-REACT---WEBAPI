@@ -1,0 +1,74 @@
+/* Full page background and centering */
+.page-background {
+    min-height: 100vh; /* Full viewport height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical center */
+    align-items: center;     /* horizontal center */
+    background: linear-gradient(135deg, #f0f4f8, #d9e2ec); /* subtle gradient background */
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* Title of the destination */
+h2 {
+    font-family: 'Arial', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #333;
+}
+
+/* Paragraph descriptions */
+p {
+    font-family: 'Arial', sans-serif;
+    font-size: 1rem;
+    margin: 10px 0;
+    color: #555;
+    text-align: center;
+    max-width: 700px; /* keep text readable */
+}
+
+/* Image styling */
+img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Comments section container */
+.header-style {
+    width: 100%;
+    max-width: 800px;
+    background-color: rgba(255, 255, 255, 0.9); /* semi-transparent card */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    margin-top: 30px;
+
+    text-align: center;
+}
+
+/* Optional: style individual comments inside DestinationsComments component */
+.header-style ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.header-style li {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.header-style li:last-child {
+    border-bottom: none;
+}
+
+.header-style li p {
+    margin: 0;
+    color: #333;
+}
